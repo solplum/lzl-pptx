@@ -1,0 +1,1409 @@
+{
+  "version": "1.0",
+  "styles": [
+    {
+      "id": "woven-impasto",
+      "name_zh": "织光厚涂油画",
+      "subtitle_zh": "亚麻布上的钴蓝暮色与玫瑰金笔触",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#152432",
+        "surface": "#203747",
+        "border": "#476575",
+        "track": "#304756",
+        "ink": "#FFF1DD",
+        "muted": "#C4D2DA",
+        "accent": "#FF996E",
+        "accent2": "#70D0CA",
+        "accent3": "#F4C661"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.06,
+        "corner_radius": 0.03,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "editorial_rule"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "push",
+        "split",
+        "fade"
+      ],
+      "signature_anims": [
+        "slow_zoom",
+        "drift_in",
+        "wipe_right"
+      ],
+      "hero_image": "fjord-twilight-impasto.jpg",
+      "secondary_image": "canyon-nocturne-impasto.jpg",
+      "cover_text_zone": "left",
+      "cover_use_scrim": true,
+      "slide1": {
+        "eyebrow": "WOVEN IMPASTO · 亚麻厚涂",
+        "title_line1": "霞入峡湾",
+        "title_line2": "碎在潮头",
+        "subtitle": "钴蓝与杏红，织成暮色里的水面"
+      },
+      "slide2": {
+        "layout": "L07",
+        "eyebrow": "02 · 夜色中的笔触",
+        "title": "山路尽头，一盏铜灯",
+        "colophon_vert": "",
+        "bullets": [
+          "猪鬃笔顺着风向织出蓝色夜空",
+          "厚起的铜橙色油彩照亮岩壁与湿路",
+          "深靛与暗翠连成整片峡谷阴影"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 暮色明暗分布",
+        "title": "右岸迎光，左岸藏字",
+        "subtitle": "峡湾原图相对亮度，左右各取四成画幅，标尺上限为 0.20",
+        "kpis": [
+          {
+            "label": "峡湾左侧",
+            "value": "0.072",
+            "ratio": 0.36,
+            "color_key": "accent"
+          },
+          {
+            "label": "峡湾全幅",
+            "value": "0.125",
+            "ratio": 0.625,
+            "color_key": "accent2"
+          },
+          {
+            "label": "峡湾右侧",
+            "value": "0.196",
+            "ratio": 0.98,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "让最厚的一笔留给光",
+        "subtitle": "亚麻布承住暗色，起伏的颜料接住夕阳",
+        "trio": [
+          {
+            "title": "01 · 笔势",
+            "line1": "云随风势斜行",
+            "line2": "水面横排短笔",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 光源",
+            "line1": "橙红只落在灯旁",
+            "line2": "冷靛连起两岸",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 推镜",
+            "line1": "峡湾缓推4.5%",
+            "line2": "题字停在左侧暗底",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "01 / 12  ·  woven-impasto  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "classical-and-impressionist",
+      "name_zh": "古典罩染与印象外光",
+      "subtitle_zh": "熟褐色薄釉与奶油色底布上的碎光",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#241810",
+        "surface": "#36261B",
+        "border": "#72543B",
+        "track": "#503F32",
+        "ink": "#F9ECD4",
+        "muted": "#D4C0A4",
+        "accent": "#EAC078",
+        "accent2": "#AFBDDF",
+        "accent3": "#DAA191"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "宋体"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "gallery_mat"
+      },
+      "preferred_layouts": [
+        "L04",
+        "L02",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "fade",
+        "morph",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade",
+        "fade_float",
+        "wipe_right"
+      ],
+      "hero_image": "classical-chiaroscuro-violin.jpg",
+      "secondary_image": "impressionist-sunlit-meadow.jpg",
+      "cover_text_zone": "left",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "GLAZE & LIGHT · 古典油画",
+        "title_line1": "高窗之下",
+        "title_line2": "琴声未起",
+        "subtitle": "一道斜光，掠过旧琴与黄铜卡尺"
+      },
+      "slide2": {
+        "layout": "L02",
+        "eyebrow": "02 · 从室内到旷野",
+        "title": "花房里，白纸鸢停在正午",
+        "colophon_vert": "",
+        "bullets": [
+          "奶油色底布从轻薄的花草笔触间透出",
+          "淡紫与天蓝铺开铁架下的凉意",
+          "清晰的纸鸢轮廓悬在松散的花粉之间"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 双幅展陈比例",
+        "title": "暗室收紧，旷野展开",
+        "subtitle": "竖幅琴台保持三比四原貌，横幅花房铺展在上方",
+        "kpis": [
+          {
+            "label": "琴台画框栏宽",
+            "value": "58%",
+            "ratio": 0.58,
+            "color_key": "accent"
+          },
+          {
+            "label": "花房画幅高度",
+            "value": "64%",
+            "ratio": 0.64,
+            "color_key": "accent2"
+          },
+          {
+            "label": "尾页留白",
+            "value": "56%",
+            "ratio": 0.56,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "一束窗光，两种画法",
+        "subtitle": "薄釉藏住琴身的暗边，轻笔放开草甸的空气",
+        "trio": [
+          {
+            "title": "01 · 展框",
+            "line1": "右框收全琴身",
+            "line2": "左栏留给题字",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 罩染",
+            "line1": "暗边融入赭褐",
+            "line2": "琴头只提一线白",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 换景",
+            "line1": "花房淡入",
+            "line2": "画框收至页侧",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "02 / 12  ·  classical-and-impressionist  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "ink-and-mineral",
+      "name_zh": "东方水墨与青绿岩彩",
+      "subtitle_zh": "生宣上的松烟墨与绢本上的石青石绿",
+      "polarity": "light",
+      "palette": {
+        "bg": "#F4EFE3",
+        "surface": "#FBF8F0",
+        "border": "#C9BDA6",
+        "track": "#E1DACB",
+        "ink": "#1F2724",
+        "muted": "#595E53",
+        "accent": "#A1392D",
+        "accent2": "#256454",
+        "accent3": "#31587E"
+      },
+      "fonts": {
+        "display": "楷体",
+        "body": "宋体"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": true,
+        "seal_text": "观澜",
+        "use_vertical_colophon": true,
+        "frame_style": "silk_scroll"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L05",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "split",
+        "fade",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade",
+        "wipe_down",
+        "wipe_right"
+      ],
+      "hero_image": "ink-mist-gorge.jpg",
+      "secondary_image": "mineral-cliff-pavilion.jpg",
+      "cover_text_zone": "right",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "INK & MINERAL · 水墨青绿",
+        "title_line1": "山止于墨",
+        "title_line2": "水行于白",
+        "subtitle": "一叶孤舟，穿过未曾落墨的江面"
+      },
+      "slide2": {
+        "layout": "L05",
+        "eyebrow": "02 · 绢本设色",
+        "title": "青峰之上，候日而观",
+        "colophon_vert": "云开群岫出",
+        "bullets": [
+          "铁线勾出峰峦与观星台的骨架",
+          "石青石绿层层积染，细粒浮于绢面",
+          "云带隔开山势，金箔只点日轮"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 纸色与墨色",
+        "title": "江右留白，恰可落款",
+        "subtitle": "原图相对亮度，峡江右侧四成画幅的纹理起伏最小",
+        "kpis": [
+          {
+            "label": "峡江左侧",
+            "value": "29.8%",
+            "ratio": 0.298,
+            "color_key": "accent"
+          },
+          {
+            "label": "峡江右侧",
+            "value": "86.5%",
+            "ratio": 0.865,
+            "color_key": "accent2"
+          },
+          {
+            "label": "青绿山崖全幅",
+            "value": "21.2%",
+            "ratio": 0.212,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "墨尽处，江天自远",
+        "subtitle": "一角重山，一段空江，一方朱砂小印",
+        "trio": [
+          {
+            "title": "01 · 虚实",
+            "line1": "左崖压住水势",
+            "line2": "右上留给题字",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 笔骨",
+            "line1": "飞白擦出石骨",
+            "line2": "湿墨沿纸纹洇开",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 题跋",
+            "line1": "竖题沿绢边展开",
+            "line2": "末页落一方朱印",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "03 / 12  ·  ink-and-mineral  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "transparent-watercolor",
+      "name_zh": "透明水彩与钢笔淡彩",
+      "subtitle_zh": "冷压棉纸的透光、水痕与群青沉淀",
+      "polarity": "light",
+      "palette": {
+        "bg": "#FAF9F1",
+        "surface": "#EDF3F2",
+        "border": "#B9CED2",
+        "track": "#D6E4E6",
+        "ink": "#193447",
+        "muted": "#496273",
+        "accent": "#245E91",
+        "accent2": "#984B33",
+        "accent3": "#396954"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.02,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "paper_margin"
+      },
+      "preferred_layouts": [
+        "L03",
+        "L04",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "fade",
+        "morph",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade_float",
+        "fade",
+        "wipe_right"
+      ],
+      "hero_image": "watercolor-rain-canal.jpg",
+      "secondary_image": "watercolor-sketch-cafe.jpg",
+      "cover_text_zone": "top",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "TRANSPARENT WATERCOLOR · 透明水彩",
+        "title_line1": "书架之间",
+        "title_line2": "一舟过晨光",
+        "subtitle": "玻璃穹顶的倒影，落在冷压棉纸上"
+      },
+      "slide2": {
+        "layout": "L04",
+        "eyebrow": "02 · 街角写生",
+        "title": "让颜色走出钢笔线",
+        "colophon_vert": "",
+        "bullets": [
+          "深褐色防水墨线撑起街角透视",
+          "赭黄墙面与天蓝投影交叠成透明色层",
+          "杯沿与石板路的亮处保留纸白"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 淡彩入画节奏",
+        "title": "像水分散开，也像水痕收干",
+        "subtitle": "三个原生入场动作的设计时长，以一秒为满格",
+        "kpis": [
+          {
+            "label": "题字浮现",
+            "value": "550ms",
+            "ratio": 0.55,
+            "color_key": "accent"
+          },
+          {
+            "label": "街景淡入",
+            "value": "700ms",
+            "ratio": 0.7,
+            "color_key": "accent2"
+          },
+          {
+            "label": "细线横展",
+            "value": "850ms",
+            "ratio": 0.85,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "最亮的地方，留给纸",
+        "subtitle": "群青沉入纸纹，熟赭沿着水痕慢慢停下",
+        "trio": [
+          {
+            "title": "01 · 纸边",
+            "line1": "题字落在上沿",
+            "line2": "水路直通纸边",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 干湿",
+            "line1": "湿笔放开倒影",
+            "line2": "干笔掠过波尖",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 显色",
+            "line1": "街景从纸白中淡入",
+            "line2": "细线向右展开",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "04 / 12  ·  transparent-watercolor  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "relief-printmaking",
+      "name_zh": "木刻版画与专色套印",
+      "subtitle_zh": "楮纸纤维、刻刀沟槽与有限色版",
+      "polarity": "light",
+      "palette": {
+        "bg": "#F3E6C9",
+        "surface": "#FBF3E1",
+        "border": "#B7A17F",
+        "track": "#E7D6B4",
+        "ink": "#162F3E",
+        "muted": "#5F5141",
+        "accent": "#AC3223",
+        "accent2": "#135659",
+        "accent3": "#80540E"
+      },
+      "fonts": {
+        "display": "微软雅黑",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "woodblock_border"
+      },
+      "preferred_layouts": [
+        "L04",
+        "L03",
+        "L08",
+        "L02"
+      ],
+      "signature_transitions": [
+        "push",
+        "split",
+        "push"
+      ],
+      "signature_anims": [
+        "wipe_down",
+        "wipe_right",
+        "fade"
+      ],
+      "hero_image": "print-woodcut-lighthouse.jpg",
+      "secondary_image": "print-ukiyo-riso-train.jpg",
+      "cover_text_zone": "right",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "RELIEF PRINT · 双版木刻",
+        "title_line1": "刻开黑浪",
+        "title_line2": "灯就亮了",
+        "subtitle": "一版炭黑，一版朱红，一束楮纸原色"
+      },
+      "slide2": {
+        "layout": "L03",
+        "eyebrow": "02 · 海上夜行列车",
+        "title": "四次套印，驶过一轮红月",
+        "colophon_vert": "",
+        "bullets": [
+          "普鲁士蓝主版刻出桥拱与海浪",
+          "柿红月轮与列车共用一块色版",
+          "赭金车窗叠上海青，露出细密印点"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 专色用量",
+        "title": "从黑白刀痕到四色叠印",
+        "subtitle": "按两幅作品的用色配方计算，四种专色为满格",
+        "kpis": [
+          {
+            "label": "灯塔黑版",
+            "value": "1色",
+            "ratio": 0.25,
+            "color_key": "accent"
+          },
+          {
+            "label": "灯塔套朱后",
+            "value": "2色",
+            "ratio": 0.5,
+            "color_key": "accent2"
+          },
+          {
+            "label": "夜车套印",
+            "value": "4色",
+            "ratio": 1.0,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "纸上的白，也是刀刻出来的",
+        "subtitle": "刻去浪花，留下岩岸，最后压上一道朱红",
+        "trio": [
+          {
+            "title": "01 · 纸幅",
+            "line1": "左框保留整张木刻",
+            "line2": "右栏排两行大字",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 色版",
+            "line1": "黑版压住浪底",
+            "line2": "朱红点亮塔灯",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 套印",
+            "line1": "夜车横推入场",
+            "line2": "色条逐道向右展开",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "05 / 12  ·  relief-printmaking  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "editorial-and-anime-bg",
+      "name_zh": "手绘动画背景与绘本",
+      "subtitle_zh": "海蓝广告色、哑光水粉与彩铅纸纹",
+      "polarity": "light",
+      "palette": {
+        "bg": "#E5F4FD",
+        "surface": "#F7FCFF",
+        "border": "#A8C9DF",
+        "track": "#CFE1ED",
+        "ink": "#122F50",
+        "muted": "#415E77",
+        "accent": "#145E9A",
+        "accent2": "#984233",
+        "accent3": "#315E52"
+      },
+      "fonts": {
+        "display": "微软雅黑",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.02,
+        "corner_radius": 0.08,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "animation_cel"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L02",
+        "L08",
+        "L03"
+      ],
+      "signature_transitions": [
+        "push",
+        "fade",
+        "fade"
+      ],
+      "signature_anims": [
+        "drift_in",
+        "fade_float",
+        "wipe_right"
+      ],
+      "hero_image": "anime-summer-station.jpg",
+      "secondary_image": "storybook-autumn-bakery.jpg",
+      "cover_text_zone": "right",
+      "cover_use_scrim": true,
+      "slide1": {
+        "eyebrow": "PAINTED BACKGROUNDS · 盛夏篇",
+        "title_line1": "潮水到站",
+        "title_line2": "云还没走",
+        "subtitle": "海水漫过铁轨，站台上的钟照常走着"
+      },
+      "slide2": {
+        "layout": "L02",
+        "eyebrow": "02 · 绘本的秋日黄昏",
+        "title": "面包出炉时，整棵树都亮了",
+        "colophon_vert": "",
+        "bullets": [
+          "蜂蜜色窗光沿螺旋木梯逐层升起",
+          "彩铅交叉线留住树皮与旧瓦的粗糙",
+          "水粉轻点苔藓，炉烟散进靛蓝暮色"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 两场戏的明暗",
+        "title": "从海边正午，到树屋黄昏",
+        "subtitle": "原图相对亮度，站台右侧采用浅海蓝局部衬底",
+        "kpis": [
+          {
+            "label": "站台左侧",
+            "value": "19.1%",
+            "ratio": 0.191,
+            "color_key": "accent"
+          },
+          {
+            "label": "站台右侧",
+            "value": "41.2%",
+            "ratio": 0.412,
+            "color_key": "accent2"
+          },
+          {
+            "label": "面包坊全幅",
+            "value": "10.8%",
+            "ratio": 0.108,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "风景里，藏着刚发生的事",
+        "subtitle": "褪色长椅、没入水中的铁轨，以及窗边刚升起的热气",
+        "trio": [
+          {
+            "title": "01 · 空间",
+            "line1": "左侧留下候车亭",
+            "line2": "右侧浅蓝衬字",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 时刻",
+            "line1": "云底铺冷蓝",
+            "line2": "窗内添蜂蜜色",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 入场",
+            "line1": "题字轻移入画",
+            "line2": "树屋从暮色中浮现",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "06 / 12  ·  editorial-and-anime-bg  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "charcoal-and-dry-media",
+      "name_zh": "炭笔素描与古典三色粉笔",
+      "subtitle_zh": "粗纹棉纸上的炭黑、红垩与橡皮提光",
+      "polarity": "light",
+      "palette": {
+        "bg": "#EFE4D0",
+        "surface": "#F8F0E2",
+        "border": "#BCAA90",
+        "track": "#DED0B9",
+        "ink": "#221F1C",
+        "muted": "#605548",
+        "accent": "#913E29",
+        "accent2": "#584031",
+        "accent3": "#45423D"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "宋体"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "drawing_mat"
+      },
+      "preferred_layouts": [
+        "L04",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "morph",
+        "fade",
+        "split"
+      ],
+      "signature_anims": [
+        "fade",
+        "wipe_right",
+        "wipe_down"
+      ],
+      "hero_image": "charcoal-old-craftsman.jpg",
+      "secondary_image": "sanguine-classical-horse.jpg",
+      "cover_text_zone": "right",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "CHARCOAL STUDIES · 炭笔习作",
+        "title_line1": "表针将动",
+        "title_line2": "手却静了",
+        "subtitle": "侧窗的光，停在修表匠的指节上"
+      },
+      "slide2": {
+        "layout": "L07",
+        "eyebrow": "02 · 手与工具的局部",
+        "title": "从一片炭黑里，擦出光",
+        "colophon_vert": "",
+        "bullets": [
+          "压缩炭条把背心与工坊暗墙连成一体",
+          "柳炭轻擦过手腕，留住皮肤的转折",
+          "可塑橡皮提亮镊尖、镜框与指节"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 两张素描的纸色",
+        "title": "暖纸承担了马身的中间调",
+        "subtitle": "三色粉笔马保持三比四原幅，左侧展框与右侧亮度表并列",
+        "kpis": [
+          {
+            "label": "匠人左侧",
+            "value": "15.3%",
+            "ratio": 0.153,
+            "color_key": "accent"
+          },
+          {
+            "label": "匠人全幅",
+            "value": "28.2%",
+            "ratio": 0.282,
+            "color_key": "accent2"
+          },
+          {
+            "label": "骏马全幅",
+            "value": "57.2%",
+            "ratio": 0.572,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "一只手的静，一匹马的动",
+        "subtitle": "炭粉塑出重量，红垩顺着肌肉走，白垩落在颈背最高处",
+        "trio": [
+          {
+            "title": "01 · 肖像",
+            "line1": "左框收全人物",
+            "line2": "右栏保留纸边",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 特写",
+            "line1": "镊尖与指节同框",
+            "line2": "原框缓推看手势",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 习作",
+            "line1": "马图按原幅入左框",
+            "line2": "右栏并列三档明度",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "07 / 12  ·  charcoal-and-dry-media  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "analog-film-darkroom",
+      "name_zh": "电影胶片与银盐暗房",
+      "subtitle_zh": "钨丝灯的暖色晕化与硒调银盐黑",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#0E1F21",
+        "surface": "#172E30",
+        "border": "#395456",
+        "track": "#2F4548",
+        "ink": "#F2ECE1",
+        "muted": "#B8C9C6",
+        "accent": "#F7B370",
+        "accent2": "#86C1C1",
+        "accent3": "#C0C5CB"
+      },
+      "fonts": {
+        "display": "微软雅黑",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.04,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "film_gate"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L04",
+        "L08",
+        "L02"
+      ],
+      "signature_transitions": [
+        "fade",
+        "split",
+        "fade"
+      ],
+      "signature_anims": [
+        "slow_zoom",
+        "fade",
+        "wipe_right"
+      ],
+      "hero_image": "film-tokyo-rain-35mm.jpg",
+      "secondary_image": "darkroom-silver-coast.jpg",
+      "cover_text_zone": "left",
+      "cover_use_scrim": true,
+      "slide1": {
+        "eyebrow": "35 MM · TUNGSTEN NEGATIVE",
+        "title_line1": "午夜水下",
+        "title_line2": "一翼掠过",
+        "subtitle": "隔着潮湿的玻璃，旅人抬头看见蝠鲼"
+      },
+      "slide2": {
+        "layout": "L04",
+        "eyebrow": "02 · 120 黑白银盐相纸",
+        "title": "退潮以后，岩石慢慢显影",
+        "colophon_vert": "",
+        "bullets": [
+          "玄武岩沉入硒调黑，湿润纹理依然可辨",
+          "银灰海水沿着暗沙留下细长的浪迹",
+          "雾气由浅灰过渡到带有层次的珠白"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 底片与相纸",
+        "title": "从深海暗部，到海雾高光",
+        "subtitle": "原图相对亮度，海岸上部取画面高度的三成半",
+        "kpis": [
+          {
+            "label": "水下通道全幅",
+            "value": "3.6%",
+            "ratio": 0.036,
+            "color_key": "accent"
+          },
+          {
+            "label": "银盐海岸全幅",
+            "value": "25%",
+            "ratio": 0.25,
+            "color_key": "accent2"
+          },
+          {
+            "label": "海岸上部",
+            "value": "73%",
+            "ratio": 0.73,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "灯光退去，银粒留下",
+        "subtitle": "彩色负片记录水下的温度，黑白相纸留下海岸的层次",
+        "trio": [
+          {
+            "title": "01 · 取景",
+            "line1": "左上压深青底",
+            "line2": "穹顶留给蝠鲼",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 乳剂",
+            "line1": "灯边收一圈暖晕",
+            "line2": "海雾只留银灰",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 镜头",
+            "line1": "通道缓推",
+            "line2": "海岸淡入后静止",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "08 / 12  ·  analog-film-darkroom  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "tactile-craft-diorama",
+      "name_zh": "羊毛毡微缩与立体纸雕",
+      "subtitle_zh": "靛蓝毡布、软陶指纹与七层暖光纸景",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#20253A",
+        "surface": "#2B3248",
+        "border": "#536278",
+        "track": "#3C435B",
+        "ink": "#FFF2D9",
+        "muted": "#C6CEDC",
+        "accent": "#FFCA79",
+        "accent2": "#A6D2AD",
+        "accent3": "#F99884"
+      },
+      "fonts": {
+        "display": "微软雅黑",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.04,
+        "corner_radius": 0.14,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "shadow_box"
+      },
+      "preferred_layouts": [
+        "L03",
+        "L06",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "circle",
+        "morph",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade_float",
+        "focus_pulse",
+        "wipe_right"
+      ],
+      "hero_image": "craft-felt-lighthouse-diorama.jpg",
+      "secondary_image": "craft-papercut-forest-lightbox.jpg",
+      "cover_text_zone": "top",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "MINIATURE THEATRE · 手作小剧场",
+        "title_line1": "龟背上",
+        "title_line2": "有座灯塔",
+        "subtitle": "羊毛毡做海龟，松软的棉絮做云海"
+      },
+      "slide2": {
+        "layout": "L06",
+        "eyebrow": "02 · 松林纸雕灯箱",
+        "title": "七层纸，隔出一座山谷",
+        "colophon_vert": "",
+        "bullets": [
+          "每层采用二百五十克哑光棉纸",
+          "纸层相隔三至五毫米，逐级投下细影",
+          "暖灯藏在月洞之后，照亮远山与溪桥"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 七层纸景的空间设计",
+        "title": "从近处的松针，到远处的月",
+        "subtitle": "按七层灯箱设计分配前、中、后景，正面观看时各层保持清晰",
+        "kpis": [
+          {
+            "label": "近处松林",
+            "value": "2层",
+            "ratio": 0.2857,
+            "color_key": "accent"
+          },
+          {
+            "label": "溪桥与鹿",
+            "value": "3层",
+            "ratio": 0.4286,
+            "color_key": "accent2"
+          },
+          {
+            "label": "远山与月",
+            "value": "2层",
+            "ratio": 0.2857,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "小小灯火，照见手上的功夫",
+        "subtitle": "毛丝接住轮廓光，软陶留住指纹，纸层投下真正的影子",
+        "trio": [
+          {
+            "title": "01 · 搭景",
+            "line1": "上栏裁一条靛蓝",
+            "line2": "棉云托住龟背",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 焦点",
+            "line1": "近景毛丝微虚",
+            "line2": "纸层边缘清晰",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 灯光",
+            "line1": "圆形展开月洞",
+            "line2": "月轮放大3%后复位",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "09 / 12  ·  tactile-craft-diorama  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "sacred-ornamental-craft",
+      "name_zh": "黑漆螺钿与铅条彩窗",
+      "subtitle_zh": "暖黑漆地、贝母虹彩与逆光宝石玻璃",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#19130E",
+        "surface": "#2B2119",
+        "border": "#705638",
+        "track": "#443729",
+        "ink": "#FFF0CF",
+        "muted": "#DCC6A4",
+        "accent": "#E3B961",
+        "accent2": "#78CEBD",
+        "accent3": "#E8A6B4"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "gilt_rule"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L04",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "circle",
+        "split",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade",
+        "focus_pulse",
+        "wipe_right"
+      ],
+      "hero_image": "ornamental-lacquer-cosmic-whale.jpg",
+      "secondary_image": "ornamental-stained-glass-sea.jpg",
+      "cover_text_zone": "right",
+      "cover_use_scrim": true,
+      "slide1": {
+        "eyebrow": "URUSHI & RADEN · 黑漆螺钿",
+        "title_line1": "鲸游漆海",
+        "title_line2": "尾过星河",
+        "subtitle": "鲍贝镶成鳍翼，莳绘金粉散作星尘"
+      },
+      "slide2": {
+        "layout": "L04",
+        "eyebrow": "02 · 铅条镶嵌彩窗",
+        "title": "一扇彩窗，盛下风浪",
+        "colophon_vert": "",
+        "bullets": [
+          "右侧三比四立框完整保留石砌尖拱",
+          "深色铅条沿帆索与浪峰交接成网",
+          "背光穿过钴蓝与蜜色玻璃，显出气泡与压纹"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 漆面与窗框的尺度",
+        "title": "纹饰越密，素地越珍贵",
+        "subtitle": "漆屏题字置于右下深色衬底，彩窗与说明分栏展陈",
+        "kpis": [
+          {
+            "label": "漆屏题字区面积",
+            "value": "18%",
+            "ratio": 0.18,
+            "color_key": "accent"
+          },
+          {
+            "label": "彩窗画框栏宽",
+            "value": "56%",
+            "ratio": 0.56,
+            "color_key": "accent2"
+          },
+          {
+            "label": "尾页素漆留白",
+            "value": "58%",
+            "ratio": 0.58,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "贝母含光，彩窗透光",
+        "subtitle": "黑漆托起贝壳的虹彩，铅条围住玻璃里的日出",
+        "trio": [
+          {
+            "title": "01 · 镶嵌",
+            "line1": "右下留一块素漆",
+            "line2": "贝片沿鲸腹转折",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 透光",
+            "line1": "右框收全尖拱",
+            "line2": "左栏避开铅网",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 开合",
+            "line1": "圆形转场引出旭日",
+            "line2": "日轮标记放大3%再收",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "10 / 12  ·  sacred-ornamental-craft  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "architectural-material-light",
+      "name_zh": "建筑材料与自然光",
+      "subtitle_zh": "清水混凝土、暖洞石与玄武岩水庭",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#1D2123",
+        "surface": "#2A3032",
+        "border": "#596264",
+        "track": "#40494C",
+        "ink": "#F6F2E8",
+        "muted": "#C1C9CB",
+        "accent": "#EAC084",
+        "accent2": "#A1BFD0",
+        "accent3": "#D1B29A"
+      },
+      "fonts": {
+        "display": "微软雅黑",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "architectural_rule"
+      },
+      "preferred_layouts": [
+        "L01",
+        "L07",
+        "L08",
+        "L03"
+      ],
+      "signature_transitions": [
+        "morph",
+        "split",
+        "push"
+      ],
+      "signature_anims": [
+        "wipe_down",
+        "fade",
+        "wipe_right"
+      ],
+      "hero_image": "arch-monolith-skylight.jpg",
+      "secondary_image": "arch-monolith-skylight.jpg",
+      "cover_text_zone": "left",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "MATERIAL & LIGHT · 水庭",
+        "title_line1": "天光斜落",
+        "title_line2": "石壁生波",
+        "subtitle": "一道天窗，把午后的太阳引入长廊"
+      },
+      "slide2": {
+        "layout": "L07",
+        "eyebrow": "02 · 同一长廊的材料特写",
+        "title": "光落在石材的孔隙里",
+        "colophon_vert": "",
+        "bullets": [
+          "沿原图右侧推近，保留墙体垂直线",
+          "模板木纹与洞石孔隙交替显露",
+          "浅池反射的金色水纹扫过石壁"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 天光分布",
+        "title": "一条明暗分界，划出空间",
+        "subtitle": "长廊原图相对亮度，标尺上限为 0.20，左侧暗拱承担标题",
+        "kpis": [
+          {
+            "label": "长廊左侧",
+            "value": "0.018",
+            "ratio": 0.09,
+            "color_key": "accent"
+          },
+          {
+            "label": "长廊上部",
+            "value": "0.112",
+            "ratio": 0.56,
+            "color_key": "accent2"
+          },
+          {
+            "label": "长廊右侧",
+            "value": "0.164",
+            "ratio": 0.82,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "石头静止，光在移动",
+        "subtitle": "保留长廊的透视秩序，让一道斜阳解释材料与尺度",
+        "trio": [
+          {
+            "title": "01 · 轴线",
+            "line1": "题字沿左拱对齐",
+            "line2": "右侧留给天光",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 切面",
+            "line1": "同一石墙推近20%",
+            "line2": "孔隙接住水纹",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 尺度",
+            "line1": "竖线沿墙缝展开",
+            "line2": "横尺从左向右生长",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "11 / 12  ·  architectural-material-light  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    },
+    {
+      "id": "editorial-luxury-still-life",
+      "name_zh": "高定杂志静物摄影",
+      "subtitle_zh": "琥珀玻璃、粗凿洞石与墨绿生丝",
+      "polarity": "dark",
+      "palette": {
+        "bg": "#302118",
+        "surface": "#422F24",
+        "border": "#795943",
+        "track": "#5A4336",
+        "ink": "#FDF0DF",
+        "muted": "#DBC4AD",
+        "accent": "#F0BB72",
+        "accent2": "#90CBB0",
+        "accent3": "#F1A1A0"
+      },
+      "fonts": {
+        "display": "宋体",
+        "body": "微软雅黑"
+      },
+      "surface_style": {
+        "card_border": false,
+        "card_transparency": 0.0,
+        "corner_radius": 0.0,
+        "use_seal": false,
+        "seal_text": "",
+        "use_vertical_colophon": false,
+        "frame_style": "editorial_mat"
+      },
+      "preferred_layouts": [
+        "L04",
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "signature_transitions": [
+        "morph",
+        "fade",
+        "fade"
+      ],
+      "signature_anims": [
+        "fade",
+        "slow_zoom",
+        "wipe_right"
+      ],
+      "hero_image": "editorial-amber-glass-still-life.jpg",
+      "secondary_image": "editorial-amber-glass-still-life.jpg",
+      "cover_text_zone": "left",
+      "cover_use_scrim": false,
+      "slide1": {
+        "eyebrow": "STILL LIFE · 琥珀与木兰",
+        "title_line1": "一枝木兰",
+        "title_line2": "半瓶斜阳",
+        "subtitle": "午后的光，穿过手工吹制的琥珀玻璃"
+      },
+      "slide2": {
+        "layout": "L07",
+        "eyebrow": "02 · 瓶底与石台的局部",
+        "title": "金色的光，在粗石上弯折",
+        "colophon_vert": "",
+        "bullets": [
+          "沿右侧原画框推近瓶底与台面交界",
+          "玻璃竖棱把斜阳折成弯曲的金色光带",
+          "黄铜细纹与墨绿生丝衬出洞石的粗粝"
+        ]
+      },
+      "slide3": {
+        "eyebrow": "03 · 静物画面的疏密",
+        "title": "把字留在安静的地方",
+        "subtitle": "原图分区亮度标准差，标尺上限为 100，数值越小越平静",
+        "kpis": [
+          {
+            "label": "左上灰泥区",
+            "value": "20.1",
+            "ratio": 0.201,
+            "color_key": "accent"
+          },
+          {
+            "label": "右侧四成",
+            "value": "41.3",
+            "ratio": 0.413,
+            "color_key": "accent2"
+          },
+          {
+            "label": "下部三成半",
+            "value": "68.8",
+            "ratio": 0.688,
+            "color_key": "accent3"
+          }
+        ]
+      },
+      "slide4": {
+        "title": "花枝之外，留一室斜阳",
+        "subtitle": "三比四原幅保留器物的分量，深褐色页边延续灰泥墙的静谧",
+        "trio": [
+          {
+            "title": "01 · 画幅",
+            "line1": "右框收全花枝",
+            "line2": "左页只排短题",
+            "color_key": "accent"
+          },
+          {
+            "title": "02 · 材质",
+            "line1": "玻璃把光折向石面",
+            "line2": "生丝把暗部收住",
+            "color_key": "accent2"
+          },
+          {
+            "title": "03 · 视线",
+            "line1": "原框推近看瓶底",
+            "line2": "字行依次淡入",
+            "color_key": "accent3"
+          }
+        ],
+        "footer": "12 / 12  ·  editorial-luxury-still-life  ·  四页总览 2×2  ·  3840×2160 PNG"
+      }
+    }
+  ]
+}

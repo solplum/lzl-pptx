@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pptx
+!examples/**/*.pptx
+*.mp4
+_opt_1080p_cache/
+verify/
+.DS_Store
