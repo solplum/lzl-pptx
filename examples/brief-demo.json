@@ -1,0 +1,52 @@
+{
+  "palette": {
+    "bg": "#F6F6F0", "surface": "#E3EDE6", "ink": "#113831", "muted": "#46635E",
+    "accent": "#006C60", "accent2": "#BD531C", "accent3": "#356774",
+    "border": "#B4C6BF", "track": "#D9E3DE"
+  },
+  "fonts": {"body": "微软雅黑", "display": "微软雅黑"},
+  "slides": [
+    {
+      "layout": "L08", "eyebrow": "自助还书服务    /    等候时间",
+      "headline": "周五傍晚，还书要等 12 分钟",
+      "elements": [{
+        "type": "chart", "slot": "visual", "kind": "bar", "name": "18 点至 19 点平均等候时间（分钟）",
+        "categories": ["周一", "周二", "周三", "周四", "周五"],
+        "series": [{"name": "等候时间（分钟）", "values": [4, 5, 4, 6, 12]}],
+        "number_format": "0"
+      }, {
+        "type": "textbox", "slot": "body", "anchor": "middle",
+        "lines": [
+          {"text": "2 倍", "size": 52, "font": "display", "color": "accent", "bold": true, "space_after": 14},
+          {"text": "周五的平均等候时间是周四的两倍。", "size": 20, "color": "ink", "space_after": 18},
+          {"text": "先用一台备用机测试分流效果。", "size": 17, "color": "muted"}
+        ],
+        "anim": {"kind": "fade", "delay_ms": 140, "dur_ms": 420}
+      }],
+      "source": "虚构案例    /    工作日 18:00–19:00，平均等候时间，单位为分钟"
+    },
+    {
+      "layout": "L11", "transition": {"type": "fade", "duration_ms": 420},
+      "eyebrow": "自助还书服务    /    现场分流", "headline": "排队超过 5 人时启用备用机",
+      "elements": [{
+        "type": "process", "slot": "visual", "name": "还书分流流程", "reveal": "auto",
+        "tree": {"label": "每 5 分钟查看排队人数", "children": [
+          {"label": "5 人及以内", "children": ["维持单机服务"]},
+          {"label": "超过 5 人", "children": ["启用备用机", "引导读者分流"]}
+        ]}
+      }],
+      "source": "虚构案例    /    试行规则，阈值需结合现场实测调整"
+    },
+    {
+      "layout": "L12", "transition": {"type": "fade", "duration_ms": 420},
+      "eyebrow": "自助还书服务    /    试点验收", "headline": "用连续四个周五验证分流效果",
+      "body": "每周五 18:00–19:00，记录等候时间、设备中断和增派班次。",
+      "elements": [{
+        "type": "table", "slot": "visual", "name": "试点指标",
+        "rows": [["观察项", "记录方法", "试点目标"], ["平均等待", "抽样计时", "不超过 6 分钟"],
+                 ["设备故障", "值班日志", "零次中断"], ["增派人手", "排班表", "不增加班次"]]
+      }],
+      "source": "虚构案例    /    目标值用于演示，尚无试点结果"
+    }
+  ]
+}

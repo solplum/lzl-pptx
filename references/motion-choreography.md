@@ -1,5 +1,13 @@
 # Native `.pptx` Motion Choreography & Compatibility Guide
 
+## 先排阅读顺序
+
+- 先检查完整静态页。讲解时默认保留标题、先决条件和坐标轴，只让新证据出现。复杂图以可独立理解的单元分步，父节点常驻，子节点和进入该节点的连线同时出现。不需要时整图常驻。
+- 标准 process 可用 reveal=auto（首层常驻，其他层相隔 550 ms）或 click（每层一次点击）。自定义脚本把同一语义组的图、字、底板与相关连线同步，禁止只延迟上游。自动组外层 delay=0，点击组外层 delay=indefinite。组内 delay 是相对该组开始的时间。
+- 演讲时用有意义的停顿，自动预览以观众读完为准。4 秒是验证器默认抽查时长。长媒体按真实放映时间复核，不让同一支片子在两页意外占满演示。需完整保存的素材未经授权不剪短。
+- 只有前后对象相同时使用 Morph。针对无匹配对象的纯场景切换，优先短淡入或直接切换。不要为了覆盖效果清单而轮换圆形、分割、脉冲。
+- 查看每张 playback 联系表，按片中时间定位首帧、切换中点、入场前后及稳定状态。快动作可用 ffmpeg 在疑点前后取 0.1 秒间隔画面。用真实放映核对点击组、返回上页和视频循环，CreateVideo 不等于现场点击。
+
 ## 1. Motion Primitives & Verified Compatibility
 
 | Primitive | OOXML Mechanism | Best Slide Role | Compatibility & Status |
@@ -10,9 +18,9 @@
 | **4. 2D Drift & Wipe (`drift_in`, `wipe_*`, `fade_out`)** | `<p:timing>` `entr`/`exit` + `<p:anim>` `ppt_x`/`ppt_y` decel & `wipe(left/right/down/up)` | Titles, rules, KPI bars, multi-step reveals | **PowerPoint COM Verified**; standard OOXML `<p:timing>` |
 | **5. Split Scroll & Circle Transitions** | `<p:split orient="vert\|horz" dir="out\|in"/>` / `<p:circle/>` | Clean slide-to-slide unroll when adjacent layouts differ strongly | **PowerPoint COM Supported** (cross-engine safe) |
 | **6. Seamless Cinemagraph Loop** | Embedded H.264 MP4 (`vol="0"`, `playFrom(0.0)`, `loop_mode="crossfade"`, frame-0 poster) | Cover living backdrop without reverse-motion artifacts | **PowerPoint COM Verified** (`PlayOnEntry=True`, `LoopUntilStopped=True`) |
-| **7. Character Morph (`byChar`)** | `p159:morph` `option="byChar"` | **Only** shared-character headline pivots (see Guardrails below) | **PowerPoint COM Verified** (WPS falls back to Fade) |
+| **7. Character Morph (`byChar`)** | `p159:morph` `option="byChar"` | **Only** shared-character headline pivots (see Guardrails below) | **PowerPoint COM Verified** (Fade fallback included, WPS pending) |
 
-> **Compatibility Honesty Note**: Every Microsoft PowerPoint result reported in this skill is verified directly via `verify_pptx.py` (OPC + COM `CreateVideo` + frame inspection). WPS Office and mobile WeChat viewer compatibility follow conservative OOXML practices (no `.glb`, H.264 Main `yuv420p`, `mc:Fallback <p:fade/>`, Windows pre-installed Chinese fonts) and remain marked **WPS pending manual check** until tested inside WPS on a target machine.
+> Prior results describe examples only. Run verification on the current file. Report WPS and mobile WeChat as unverified until exercised on the target viewer.
 
 ---
 

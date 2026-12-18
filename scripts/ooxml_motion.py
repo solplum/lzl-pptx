@@ -424,7 +424,7 @@ def apply_slide_timing(
     seq_children_xml: list[str] = []
 
     if video_spid is not None or on_entry_items:
-        click_par_id = alloc_id()
+        entry_par_id = alloc_id()
         group_par_id = alloc_id()
         inner_pars_xml: list[str] = []
         if video_spid is not None:
@@ -455,8 +455,8 @@ def apply_slide_timing(
         seq_children_xml.append(
             f"""
             <p:par>
-              <p:cTn id="{click_par_id}" fill="hold">
-                <p:stCondLst><p:cond delay="indefinite"/></p:stCondLst>
+              <p:cTn id="{entry_par_id}" fill="hold">
+                <p:stCondLst><p:cond delay="0"/></p:stCondLst>
                 <p:childTnLst>
                   <p:par>
                     <p:cTn id="{group_par_id}" fill="hold">

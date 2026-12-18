@@ -14,6 +14,7 @@ from pptx.util import Inches, Pt
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ooxml_motion as om  # noqa: E402
+import slide_design as design  # noqa: E402
 
 ALIGN_MAP = {
     "left": PP_ALIGN.LEFT,
@@ -64,13 +65,7 @@ def resolve_image(
 
 def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
     spec = json.loads(spec_path.read_text(encoding="utf-8"))
-    palette: dict[str, str] = spec.get("palette", {})
-    fonts: dict[str, str] = {
-        "display": "宋体",
-        "body": "微软雅黑",
-        "mono": "微软雅黑",
-        **spec.get("fonts", {}),
-    }
+    palette, fonts, surface = design.theme(spec)
 
     bg_default = resolve_color(palette.get("bg"), palette, om.hex_to_rgb("#E6D5BA"))
     ink_default = resolve_color(palette.get("ink"), palette, om.hex_to_rgb("#1E2420"))
@@ -92,8 +87,12 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
 
     slides_cfg = spec.get("slides", [])
     total_slides = len(slides_cfg)
+    if not total_slides or slide_w <= 0 or slide_h <= 0:
+        raise ValueError("Deck requires slides and a positive canvas")
 
+    previous = {}
     for s_idx, s_cfg in enumerate(slides_cfg, start=1):
+        s_cfg = design.compose(s_cfg, slide_w, slide_h, palette)
         slide = prs.slides.add_slide(blank)
         s_bg = resolve_color(s_cfg.get("bg"), palette, bg_default)
         om.set_slide_bg(slide, s_bg)
@@ -106,7 +105,12 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                 raise ValueError(f"Slide {s_idx}: unsupported transition.type={ttype!r}")
             dur = int(tr.get("duration_ms", 1100))
             if ttype == "morph":
-                om.add_morph_transition(slide, duration_ms=dur, option=tr.get("option", "byObject"))
+                option = tr.get("option", "byObject")
+                if design.morph_matches(previous, s_cfg, option) or (option == "byObject" and tr.get("auto_match")):
+                    om.add_morph_transition(slide, duration_ms=dur, option=option)
+                else:
+                    print(f"[WARN] Slide {s_idx}: unmatched {option} Morph, using fade", file=sys.stderr)
+                    om.add_fade_transition(slide, duration_ms=min(dur, 420))
             elif ttype == "push":
                 om.add_push_transition(slide, duration_ms=dur, direction=tr.get("direction", "l"))
             elif ttype == "fade":
@@ -121,6 +125,7 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
             elif ttype == "circle":
                 om.add_circle_transition(slide, duration_ms=dur)
 
+        previous = s_cfg
         # 2. Optional video background
         video_spid = None
         loop_video = True
@@ -158,6 +163,8 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
 
         def register_anim(shp, elem_cfg: dict) -> None:
             if elem_cfg.get("id"):
+                if str(elem_cfg["id"]) in id_to_spid:
+                    raise ValueError(f"Slide {s_idx}: duplicate element id {elem_cfg['id']!r}")
                 id_to_spid[str(elem_cfg["id"])] = shp.shape_id
             anim = elem_cfg.get("anim")
             if anim:
@@ -174,13 +181,7 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                     "cannot be stacked on top of video_bg (it hides the video)."
                 )
             img_path = resolve_image(l_cfg["path"], opt_dir, keep_alpha=is_alpha)
-            pic = slide.shapes.add_picture(
-                str(img_path),
-                Inches(float(l_cfg.get("left", 0.0))),
-                Inches(float(l_cfg.get("top", 0.0))),
-                Inches(lw),
-                Inches(lh),
-            )
+            pic = design.add_picture(slide, img_path, l_cfg, lw, lh)
             if l_cfg.get("name"):
                 om.set_shape_name(pic, l_cfg["name"])
             register_anim(pic, l_cfg)
@@ -281,21 +282,31 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                 )
                 register_anim(seal, el)
 
+            elif etype in ("chart", "table"):
+                from native_data import add_native_data
+                register_anim(add_native_data(slide, el, palette, fonts), el)
+
+            elif etype == "process":
+                anim_items.extend(design.add_process(slide, el, palette, fonts))
+
             elif etype == "card":
-                bdr_cfg = el.get("border", "border")
+                bdr_cfg = el.get("border", "border" if surface.get("card_border", False) else None)
                 bdr_c = None if bdr_cfg is None else resolve_color(bdr_cfg, palette, border_default)
+                card_fill = resolve_color(el.get("fill"), palette, card_default)
+                heading = design.readable(str(accent_default), str(card_fill), str(ink_default))
+                radius = float(el.get("radius", surface.get("corner_radius", 0.03)))
                 card = om.add_rect(
                     slide,
                     float(el["left"]),
                     float(el["top"]),
                     float(el["width"]),
                     float(el["height"]),
-                    fill_color=resolve_color(el.get("fill"), palette, card_default),
+                    fill_color=card_fill,
                     border_color=bdr_c,
                     border_pt=float(el.get("border_pt", 1.0)),
-                    rounded=True,
-                    radius=float(el.get("radius", 0.06)),
-                    transparency=el.get("transparency"),
+                    rounded=radius > 0,
+                    radius=radius,
+                    transparency=el.get("transparency", surface.get("card_transparency")),
                     name=el.get("name"),
                 )
                 tf = card.text_frame
@@ -309,8 +320,8 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                 om.style_run(
                     p0.add_run(),
                     el.get("title", ""),
-                    float(el.get("title_size", 17)),
-                    resolve_color(el.get("title_color"), palette, accent_default),
+                    float(el.get("title_size", 19)),
+                    resolve_color(el.get("title_color"), palette, om.hex_to_rgb(heading)),
                     bold=True,
                     font_name=resolve_font(el.get("title_font"), fonts, "display"),
                 )
@@ -322,8 +333,8 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                     om.style_run(
                         pb.add_run(),
                         f"•  {b_text}",
-                        float(el.get("body_size", 13)),
-                        ink_default if b_idx == 0 else muted_default,
+                        float(el.get("body_size", 16)),
+                        ink_default,
                         font_name=fonts["body"],
                     )
                 register_anim(card, el)
@@ -362,7 +373,7 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                 anim_items.append({"spid": lbl_tb.shape_id, "kind": "fade_float", "delay_ms": max(0, delay - 60), "dur_ms": 420})
                 anim_items.append({"spid": val_tb.shape_id, "kind": "fade_float", "delay_ms": max(0, delay - 60), "dur_ms": 420})
                 if bar_ratio > 0.0:
-                    fill_w = max(0.16, total_w * bar_ratio)
+                    fill_w = total_w * bar_ratio
                     fill_bar = om.add_rect(
                         slide, lx, ty + 0.44, fill_w, 0.14, bar_col, rounded=True, radius=0.45
                     )
@@ -397,8 +408,9 @@ def build_from_spec(spec_path: Path, out_pptx: Path) -> Path:
                     spid = int(raw["spid"])
                 return _make_anim_entry(spid, raw)
 
-            on_entry = [*anim_items, *[_resolve_tl_item(x) for x in tl_cfg.get("on_entry", [])]]
-            on_click = []
+            on_entry = [it for it in anim_items if it.get("trigger", "auto") != "click"]
+            on_entry.extend(_resolve_tl_item(x) for x in tl_cfg.get("on_entry", []))
+            on_click = [[it] for it in anim_items if it.get("trigger") == "click"]
             for grp in tl_cfg.get("on_click", []):
                 grp_list = grp if isinstance(grp, list) else [grp]
                 on_click.append([_resolve_tl_item(x) for x in grp_list])

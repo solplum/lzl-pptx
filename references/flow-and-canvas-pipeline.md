@@ -1,17 +1,17 @@
 # Google Flow (`flow.google.com`) + `lzl-canvas` Asset Pipeline
 
-Verified against the live December 2026 Google Flow UI via `ego-browser` (v2.3.1).
+Historical December 2026 UI reference. Check the live account, models, quoted costs and tool availability before use.
 
 ---
 
 ## 1. `lzl-canvas` Integration Rules
 
-1. Read `~/.agents/skills/lzl-canvas/SKILL.md` and select **exactly one** matching physical-medium pack (`references/styles/<pack>.md`). Never mix rules from two packs.
+1. 先说明主体、信息作用、真实资料来源、画面裁切范围和是否叠字。图表页、密集临床路径和表格允许完全无画。需要艺术素材时读 lzl-canvas/SKILL.md、references/deliverable-adapters.md 与一个匹配的画材包。不要把整页截图、真实患者资料或未授权素材传给外部生成服务。
 2. Derive the `.pptx` palette directly from the pack + generated artwork:
    - Use `ooxml_motion.sample_ground_color()` on the calm negative-space patch so slide backgrounds match the artwork seamlessly with zero box seams.
    - Pull primary ink, muted ink, and 2–3 mineral/craft accents from the pack's chromatic table.
-3. Reserve **35–50% calm negative space (`留白`)** on the left or upper sky of 16:9 prompts so native editable text sits cleanly without dark overlay bars.
-4. Always append `zero text, zero seals, zero glossy 3D rendering, zero glowing neon` (adapted to the chosen pack's Section 4 sanitizer) so PowerPoint's native editable seals and typography carry the text cleanly.
+3. 依据选定的 visual 区域决定画幅。图文分栏时让主体占据图片区。仅在叠字时为实际标题位置预留干净区域。以图换题后依然适合所有主题的背景通常缺乏信息价值。
+4. For artwork with native overlays append `zero text, zero seals, zero glossy 3D rendering, zero glowing neon` (adapted to the chosen pack's Section 4 sanitizer) so PowerPoint's native editable seals and typography carry the text cleanly.
 
 ---
 
